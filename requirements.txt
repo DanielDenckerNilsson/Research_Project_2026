@@ -1,0 +1,9 @@
+# Tested with Python 3.12.10
+matplotlib==3.11.2
+numpy==2.5.3
+openpyxl==3.1.5
+osmnet==0.1.7
+pandana==0.8
+pandas==3.0.5
+requests==2.34.2
+scipy==1.18.1
