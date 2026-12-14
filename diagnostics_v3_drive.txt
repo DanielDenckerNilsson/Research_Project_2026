@@ -1,0 +1,292 @@
+DIAGNOSTICS (check these; not needed for reading the results)
+
+Housing price: BM011, category 'Owner-occupied flat', mean of latest 8 quarters (2024Q3..2026Q2), min 4 quarters with data.
+
+--------------------------------------------------------------------------
+Copenhagen+Frederiksberg
+--------------------------------------------------------------------------
+Acute/emergency hospitals - kept (8):
+  + Amager Hospital - Italiensvej  (55.6552, 12.6202)
+  + Gentofte Hospital  (55.7389, 12.5468)
+  + Bispebjerg Hospital  (55.7144, 12.5404)
+  + Hvidovre Hospital  (55.6488, 12.4669)
+  + Rigshospitalet  (55.6970, 12.5662)
+  + Amager Hospital - Hans Bogbinders Allé  (55.6545, 12.6086)
+  + Herlev Hospital  (55.7309, 12.4422)
+  + Frederiksberg Hospital  (55.6864, 12.5227)
+Hospitals incl. public outpatient (excl. psychiatry) - kept (8):
+  + Amager Hospital - Italiensvej  (55.6552, 12.6202)
+  + Gentofte Hospital  (55.7389, 12.5468)
+  + Bispebjerg Hospital  (55.7144, 12.5404)
+  + Hvidovre Hospital  (55.6488, 12.4669)
+  + Rigshospitalet  (55.6970, 12.5662)
+  + Amager Hospital - Hans Bogbinders Allé  (55.6545, 12.6086)
+  + Herlev Hospital  (55.7309, 12.4422)
+  + Frederiksberg Hospital  (55.6864, 12.5227)
+Public psychiatric centres - kept (8):
+  + Psykiatrisk akutmodtagelse  (55.6858, 12.5218)
+  + Psykiatrisk Center Frederiksberg  (55.6862, 12.5210)
+  + Børne- og Ungdomspsykiatrisk Center  (55.7159, 12.5434)
+  + Psykiatrisk Ambulatorium Indre By og Østerbro  (55.7066, 12.5866)
+  + Atlas Psykiatrisk Klinik  (55.7061, 12.5766)
+  + Psykiatrisk Center Glostrup (afdeling Hvidovre)  (55.6495, 12.4407)
+  + Psykiatrisk Center Amager  (55.6434, 12.5859)
+  + Region Hovedstadens psykiatriske hospital  (55.7108, 12.5622)
+FINAL Acute/emergency hospitals: 8 sites
+FINAL Hospitals incl. public outpatient (excl. psychiatry): 8 sites
+FINAL Public psychiatric centres: 8 sites
+Objects in none of the sets (72) - check this list:
+  - Frelsens Hærs Krisecenter
+  - N'Finity Beauty
+  - Børneneurologisk Behandlingsklinik
+  - Privathospitalet Danmark
+  - Københavns Privathospital
+  - Udlandsvaccinationen
+  - Akutklinik
+  - Akutklinik
+  - Blod Bank
+  - Violetta Jepsen - mioæstetik og kropsterapi
+  - Lille Københavner
+  - Det Terapeutiske Rum
+  - Dansk Vaccinationscenter
+  - Rehabiliteringsenheden Lioba
+  - Lærkegård Center
+  - Rehabilitering Emdrup
+  - Rehabiliteringscenter Indre By/Østerbro, 1. sal
+  - Valmuen Speciel inst. for heroinbehandling
+  - KABS Gentofte
+  - Mit Lægehus Rødovre
+  - Smertefri.nu
+  - Copenhagen Eye Clinic
+  - Sundhedshus Vesterbro
+  - Fodterapi
+  - Speciallægeklinikken Centralen
+  - Fysioterapi & Træningsklinik
+  - Solbjerg Klinik
+  - Klinik for Fodterapi
+  - City Osteopati & Fysioterapi
+  - Capio CFR Lyngby
+  - Vanløse Fodterapi
+  - Ipsyk - Psykolog
+  - Psykoterapeuterne i Århusgade 2
+  - Frb-lægehus
+  - Psykologisk Klinik v/Anette Dawartz
+  - Øjenklinik Amager
+  - Kiropraktik i centrum
+  - Øre-Næse-Hals Specialisterne
+  - Klinik for Fodterapi v/ Lulu Hansen
+  - Frederiksberg Lægecenter
+  - Hjerteafdelingen
+  - AK Aesthetics
+  - Jordemoderklinik
+  - Falck Testing ved ankomst
+  - Body-sds
+  - Brystkræftscreening
+  - NOR: nordic Health House
+  - Nordic Clinic
+  - Vedfelt
+  - Egeklinikken
+  - Aamodt's Massage og Psykoterapi
+  - Hudklinikken Skønvirke
+  - Aleris København
+  - Øjenlæge Nis Andersen
+  - Helle og Allan Trankjær
+  - Hud- og Hyperhidroseklinik
+  - Capio Hellerup
+  - Ørestadens Kiropraktorer
+  - (unnamed)
+  - blivvaccineret.dk
+
+A) Postal-code areas (address points found: 77347)
+
+B) Schools: 56 in Soc_ref, 53 matched to an OSM school inside the study area, 3 not matched
+  Not matched (outside the bbox or name differs in OSM - check manually, add coordinates by hand if wanted):
+   * Skolen på Amagerbro (best score 0.56)
+   * Peder Lykke Skolen (best score 0.56)
+   * Ny Hollænderskolen (best score 0.63)
+
+C) Good-school sets (matched schools only; grades = kar3 >= 8.0, the city's top quarter; value = significantly better than expected)
+   any: 53 schools
+   grades: 15 schools: Den Classenske Legatskole, Sølvgades Skole, Brønshøj Skole, Kirkebjerg Skole, Øster Farimagsgades Skole, Skolen ved Sundet, Hanssted Skole, Sankt Annæ Gymnasiums Grundskole, Langelinieskolen, Heibergskolen, Lindevangskolen, Skolen på Duevej, Skolen ved Bulowsvej, Skolen på La Cours Vej, Skolen på Nyelandsvej
+   value: 5 schools: Den Classenske Legatskole, Hanssted Skole, Langelinieskolen, Lindevangskolen, Skolen ved Bulowsvej
+
+--------------------------------------------------------------------------
+Aarhus
+--------------------------------------------------------------------------
+Acute/emergency hospitals - kept (1):
+  + Aarhus Universitetshospital  (56.1908, 10.1706)
+Hospitals incl. public outpatient (excl. psychiatry) - kept (1):
+  + Aarhus Universitetshospital  (56.1908, 10.1706)
+Public psychiatric centres - kept (1):
+  + Børnepsykiatrisk klinik  (56.1819, 10.2320)
+FINAL Acute/emergency hospitals: 1 sites   <-- WARNING: fewer than 3 sites, treat this measure as unreliable (check OSM coverage)
+FINAL Hospitals incl. public outpatient (excl. psychiatry): 1 sites   <-- WARNING: fewer than 3 sites, treat this measure as unreliable (check OSM coverage)
+FINAL Public psychiatric centres: 1 sites   <-- WARNING: fewer than 3 sites, treat this measure as unreliable (check OSM coverage)
+Objects in none of the sets (34) - check this list:
+  - Bandagist center
+  - Socialpsykiatrisk Center Sydvest Kragelund
+  - Kiropraktor Lystrup
+  - Lystrup Fysioterapi
+  - RCV Respirationscenter Indgang 5 Stuen
+  - Hjerte opvågningen Indgang 2
+  - Fødeafsnit
+  - Sengeafsnit 2 Indgang 3, stuen A2.052
+  - Gynækologisk Privatklinik Anette Peen
+  - Børnelægen Aarhus
+  - Reumatologisk Klinik
+  - MR Scanner
+  - Øre Næse Hals Klinik Speciallæge, ph.d. Bo Karlsmose
+  - Familier og Spiseforstyrrelser Holmstrupgård
+  - AUH G314-107 Medicinsk Sengeafsnit 1-2
+  - Fødeafsnit
+  - AK Nygart
+  - Neuropsykologisk Praksis Aarhus
+  - Psykoterapeutisk Center Aarhus
+  - Psykologhuset Aarhus
+  - Klinikhappybody
+  - Center for Mentalisering
+  - Capio Privathospital
+  - Memira Eyecenter Aarhus
+  - Capio Fysioterapi
+  - Kirurgisk Klinik Frichs
+  - Aleris Aarhus
+  - Psykolog  Juana Jeppesen
+  - Lægerne Ved Domkirken Sehested, Billeskov og Kristensen
+  - Jonnas Fod- og Skønhedsklinik
+  - Favrskov Øre-Næse-Halsklinik
+  - Blivvaccineret.dk
+  - Marselisborgcentret
+  - Mølholm
+
+A) Postal-code areas (address points found: 64183)
+
+B) Schools: 42 in Soc_ref, 27 matched to an OSM school inside the study area, 15 not matched
+  Not matched (outside the bbox or name differs in OSM - check manually, add coordinates by hand if wanted):
+   * Bakkegårdsskolen (best score 0.57)
+   * Beder Skole (best score 0.46)
+   * Elsted Skole (best score 0.59)
+   * Bavnehøj Skole (best score 0.53)
+   * Malling Skole (best score 0.62)
+   * Mårslet Skole (best score 0.50)
+   * Sabro-Korsvejskolen (best score 0.43)
+   * Skødstrup Skole (best score 0.43)
+   * Solbjergskolen (best score 0.75)
+   * Sølystskolen (best score 0.55)
+   * Hårup Skole (best score 0.47)
+   * Virupskolen (best score 0.44)
+   * Næshøjskolen (best score 0.62)
+   * Skæring Skole (best score 0.53)
+   * Lystrup Skole (best score 0.50)
+
+C) Good-school sets (matched schools only; grades = kar3 >= 7.9, the city's top quarter; value = significantly better than expected)
+   any: 27 schools
+   grades: 7 schools: Ellevangskolen, Gammelgaardsskolen, Kragelundskolen, Frederiksbjerg Skole, Risskov Skole, Rundhøjskolen, Skåde Skole
+   value: 3 schools: Frederiksbjerg Skole, Risskov Skole, Rundhøjskolen
+
+
+==========================================================================
+DETAILED CORRELATIONS (with p-values)
+==========================================================================
+  Postal codes: price/m2 -> acute hospitals | Cph+Frb n= 11  rho=+0.42  95% CI [-0.21, +0.94]  p=0.201
+  Postal codes: price/m2 -> acute hospitals | Aarhus n=  9  rho=-0.62  95% CI [-0.98, +0.11]  p=0.077
+  Postal codes: price/m2 -> acute hospitals | Both (percentile) n= 20  rho=-0.05  95% CI [-0.51, +0.46]  p=0.848
+  Postal codes: price/m2 -> incl. public outpatient | Cph+Frb n= 11  rho=+0.42  95% CI [-0.21, +0.94]  p=0.201
+  Postal codes: price/m2 -> incl. public outpatient | Aarhus n=  9  rho=-0.62  95% CI [-0.98, +0.11]  p=0.077
+  Postal codes: price/m2 -> incl. public outpatient | Both (percentile) n= 20  rho=-0.05  95% CI [-0.51, +0.46]  p=0.848
+  Postal codes: price/m2 -> psychiatric centres | Cph+Frb n= 11  rho=-0.22  95% CI [-0.72, +0.43]  p=0.519
+  Postal codes: price/m2 -> psychiatric centres | Aarhus n=  9  rho=-0.68  95% CI [-0.98, +0.11]  p=0.042
+  Postal codes: price/m2 -> psychiatric centres | Both (percentile) n= 20  rho=-0.24  95% CI [-0.64, +0.26]  p=0.299
+  Schools: Soc_ref -> acute hospitals | Cph+Frb n= 53  rho=-0.15  95% CI [-0.41, +0.14]  p=0.287
+  Schools: Soc_ref -> acute hospitals | Aarhus n= 27  rho=+0.30  95% CI [-0.10, +0.65]  p=0.125
+  Schools: Soc_ref -> acute hospitals | Both (percentile) n= 80  rho=+0.01  95% CI [-0.22, +0.24]  p=0.918
+  Schools: Soc_ref -> incl. public outpatient | Cph+Frb n= 53  rho=-0.15  95% CI [-0.41, +0.14]  p=0.287
+  Schools: Soc_ref -> incl. public outpatient | Aarhus n= 27  rho=+0.30  95% CI [-0.10, +0.65]  p=0.125
+  Schools: Soc_ref -> incl. public outpatient | Both (percentile) n= 80  rho=+0.01  95% CI [-0.22, +0.24]  p=0.918
+  Schools: Soc_ref -> psychiatric centres | Cph+Frb n= 53  rho=-0.04  95% CI [-0.31, +0.24]  p=0.799
+  Schools: Soc_ref -> psychiatric centres | Aarhus n= 27  rho=-0.04  95% CI [-0.46, +0.39]  p=0.824
+  Schools: Soc_ref -> psychiatric centres | Both (percentile) n= 80  rho=-0.06  95% CI [-0.28, +0.18]  p=0.621
+
+==========================================================================
+SCHOOLS (Soc_ref 3-year vs access measures)
+==========================================================================
+                    city                            skole  soc3  dist_m  dist_out_m  dist_psy_m  time_min  time_out_min  time_psy_min  match                        osm_name
+                  Aarhus                    Risskov Skole   8.4  4573.1      4573.1      1422.9       5.1           5.1           1.8    1.0                   Risskov Skole
+                  Aarhus               Gammelgaardsskolen   8.1  3888.4      3888.4      6901.8       4.8           4.8           8.0    1.0              Gammelgaardsskolen
+                  Aarhus                  Kragelundskolen   8.0  9511.7      9511.7      9959.4      10.6          10.6          11.7    1.0                 Kragelundskolen
+                  Aarhus                    Højvangskolen   7.9 10944.6     10944.6     12460.5      10.5          10.5          13.4    1.0                   Højvangskolen
+                  Aarhus             Frederiksbjerg Skole   7.9  5831.4      5831.4      6384.9       6.8           6.8           7.7    1.0            Frederiksbjerg Skole
+                  Aarhus                      Skåde Skole   7.9 10646.6     10646.6     10741.0      11.7          11.7          11.9    1.0                     Skåde Skole
+                  Aarhus                     Strandskolen   7.9  5524.4      5524.4      2457.5       6.1           6.1           3.1    1.0                    Strandskolen
+                  Aarhus                   Ellevangskolen   7.8  5718.9      5718.9      4248.6       6.2           6.2           5.1    1.0                  Ellevangskolen
+                  Aarhus                     Engdalskolen   7.8  6443.0      6443.0      9942.9       6.5           6.5           9.7    1.0                    Engdalskolen
+                  Aarhus                 Samsøgades Skole   7.8  3758.3      3758.3      4400.9       4.8           4.8           5.0    1.0                Samsøgades Skole
+                  Aarhus                  Rosenvangskolen   7.7  7065.4      7065.4      8142.0       7.9           7.9           9.1    1.0                 Rosenvangskolen
+                  Aarhus                    Rundhøjskolen   7.7  8784.0      8784.0      9617.3       9.6           9.6          10.8    1.0                   Rundhøjskolen
+                  Aarhus                   Skovvangskolen   7.7  3704.0      3704.0      2941.5       4.4           4.4           3.3    1.0                  Skovvangskolen
+                  Aarhus                      Holme Skole   7.5  9295.9      9295.9     10129.2       9.9           9.9          11.6    1.0                     Holme Skole
+                  Aarhus               Katrinebjergskolen   7.5  2701.2      2701.2      3864.4       3.1           3.1           4.3    1.0              Katrinebjergskolen
+                  Aarhus                   Lisbjergskolen   7.5  5450.3      5450.3      7507.3       5.4           5.4           8.3    1.0                  Lisbjergskolen
+                  Aarhus                       Viby Skole   7.5  7731.5      7731.5      9092.8       7.0           7.0           9.9    1.0                      Viby Skole
+                  Aarhus                        Åby Skole   7.5  4532.8      4532.8      7022.9       5.4           5.4           7.7    1.0                       Åby Skole
+                  Aarhus               Læssøesgades Skole   7.4  5350.3      5350.3      6619.8       5.9           5.9           7.2    1.0               Læssøesgade Skole
+                  Aarhus                Vestergårdsskolen   6.9  7910.3      7910.3      9665.1       7.4           7.4          10.5    1.0               Vestergårdsskolen
+                  Aarhus                  Møllevangskolen   6.8  3292.1      3292.1      4710.7       3.9           3.9           5.0    1.0                 Møllevangskolen
+                  Aarhus                  Vorrevangskolen   6.8  2451.1      2451.1      2878.4       3.0           3.0           3.2    1.0                 Vorrevangskolen
+                  Aarhus                      Hasle Skole   6.7  2141.3      2141.3      5632.1       2.4           2.4           5.5    1.0                     Hasle Skole
+                  Aarhus                      Tilst Skole   6.7  5288.4      5288.4      9470.3       5.7           5.7           9.1    1.0                     Tilst Skole
+                  Aarhus                  Skjoldhøjskolen   6.4  5113.2      5113.2      8613.1       5.1           5.1           8.3    1.0                 Skjoldhøjskolen
+                  Aarhus                 Søndervangskolen   6.1  9809.3      9809.3     11194.2       9.2           9.2          12.1    1.0                Søndervangskolen
+                  Aarhus                      Sødalskolen   5.9  5523.6      5523.6      9009.1       5.5           5.5           8.7    1.0                     Sødalskolen
+Copenhagen+Frederiksberg Sankt Annæ Gymnasiums Grundskole   8.3   382.5       382.5      2246.3       0.5           0.5           2.9    0.9                Sankt Annæ Skole
+Copenhagen+Frederiksberg             Skolen ved Bulowsvej   8.3  1723.9      1723.9      1774.6       2.1           2.1           2.5    0.9            Skolen ved Bülowsvej
+Copenhagen+Frederiksberg                Skolen ved Sundet   8.2   782.7       782.7      3367.0       1.0           1.0           4.4    1.0               Skolen Ved Sundet
+Copenhagen+Frederiksberg                 Skolen på Duevej   8.2   605.1       605.1      1205.1       0.7           0.7           1.5    1.0                Skolen på Duevej
+Copenhagen+Frederiksberg                  Sølvgades Skole   8.1  2118.1      2118.1      2574.7       2.5           2.5           3.2    1.0                 Sølvgades Skole
+Copenhagen+Frederiksberg                   Brønshøj Skole   8.1  2873.4      2873.4      3457.8       3.9           3.9           4.3    1.0                  Brønshøj Skole
+Copenhagen+Frederiksberg                   Hanssted Skole   8.1  2958.3      2958.3      3803.3       3.1           3.1           4.7    1.0                  Hanssted Skole
+Copenhagen+Frederiksberg                    Heibergskolen   8.1  1666.8      1666.8       541.9       2.3           2.3           0.9    1.0                   Heibergskolen
+Copenhagen+Frederiksberg                 Tre Falke Skolen   8.1  2283.1      2283.1      2230.2       2.7           2.7           2.7    1.0                Tre Falke Skolen
+Copenhagen+Frederiksberg                Skolen ved Søerne   8.1  2574.1      2574.1      2231.5       3.1           3.1           3.0    1.0               Skolen ved Søerne
+Copenhagen+Frederiksberg        Den Classenske Legatskole   8.0  3266.6      3266.6      3919.5       4.2           4.2           5.2    1.0       Den Classenske Legatskole
+Copenhagen+Frederiksberg                Katrinedals Skole   8.0  2031.9      2031.9      2002.7       2.6           2.6           2.6    1.0               Katrinedals Skole
+Copenhagen+Frederiksberg        Øster Farimagsgades Skole   8.0  1790.3      1790.3      1532.6       2.2           2.2           1.8    1.0        Øster Farimagsgade Skole
+Copenhagen+Frederiksberg         Skolen på Islands Brygge   8.0  2220.6      2220.6      2823.0       2.7           2.7           3.1    1.0        Skolen på Islands Brygge
+Copenhagen+Frederiksberg                 Langelinieskolen   8.0  1735.9      1735.9       946.2       2.7           2.7           1.5    0.9  Langelinieskolen Holsteinsgade
+Copenhagen+Frederiksberg            Skolen ved Dybbølsbro   8.0  4237.7      4237.7      3754.9       5.3           5.3           4.9    1.0           Skolen ved Dybbølsbro
+Copenhagen+Frederiksberg                 Kirkebjerg Skole   7.9  3170.5      3170.5      3207.6       4.0           4.0           4.1    1.0                Kirkebjerg Skole
+Copenhagen+Frederiksberg            Skolen på Nyelandsvej   7.9  1161.2      1161.2       590.3       1.4           1.4           0.9    1.0           Skolen på Nyelandsvej
+Copenhagen+Frederiksberg                    Nyboder Skole   7.8  2336.6      2336.6      2057.4       2.8           2.8           2.6    1.0                   Nyboder Skole
+Copenhagen+Frederiksberg            Christianshavns Skole   7.8  2476.2      2476.2      3821.9       3.4           3.4           4.8    0.9       Christianshavns Gymnasium
+Copenhagen+Frederiksberg            Tove Ditlevsens Skole   7.8  3562.9      3562.9      2991.9       4.4           4.4           4.0    1.0           Tove Ditlevsens Skole
+Copenhagen+Frederiksberg                   Sortedamskolen   7.8   825.6       825.6      1220.1       1.3           1.3           1.7    0.9 Sortedamskolen indskolingshuset
+Copenhagen+Frederiksberg           Skolen på La Cours Vej   7.8   596.9       596.9       251.8       0.7           0.7           0.3    1.0          Skolen på La Cours Vej
+Copenhagen+Frederiksberg                      Husum Skole   7.7  3764.3      3764.3      4599.2       4.8           4.8           6.0    1.0                     Husum Skole
+Copenhagen+Frederiksberg                  Vibenshus Skole   7.7  2174.7      2174.7       390.1       2.8           2.8           0.6    1.0                 Vibenshus Skole
+Copenhagen+Frederiksberg       Oehlenschlægersgades Skole   7.7  3812.3      3812.3      3245.9       4.6           4.6           4.2    1.0      Oehlenschlægersgades Skole
+Copenhagen+Frederiksberg                     Ålholm Skole   7.7  3116.1      3116.1      3063.1       3.8           3.8           3.8    1.0                    Ålholm Skole
+Copenhagen+Frederiksberg                  Lindevangskolen   7.7  1568.9      1568.9      1515.9       1.9           1.9           1.9    1.0                 Lindevangskolen
+Copenhagen+Frederiksberg                    Holbergskolen   7.6  1389.0      1389.0      1599.9       1.7           1.7           1.9    1.0                   Holbergskolen
+Copenhagen+Frederiksberg                   Guldberg Skole   7.6  1400.4      1400.4      2075.8       1.7           1.7           2.4    1.0                  Guldberg Skole
+Copenhagen+Frederiksberg               Randersgades Skole   7.6  1896.8      1896.8       312.0       2.6           2.6           0.6    1.0              Randersgades Skole
+Copenhagen+Frederiksberg               Højdevangens Skole   7.6  1392.5      1392.5      1398.9       1.8           1.8           1.9    1.0              Højdevangens Skole
+Copenhagen+Frederiksberg            Lergravsparkens Skole   7.6  1108.8      1108.8      3419.0       1.3           1.3           4.3    1.0           Lergravsparkens Skole
+Copenhagen+Frederiksberg            Vigerslev Allés Skole   7.6  3300.2      3300.2      3220.2       3.5           3.5           3.9    1.0           Vigerslev Allés Skole
+Copenhagen+Frederiksberg               Vesterbro Ny Skole   7.6  3818.1      3818.1      3247.2       4.7           4.7           4.2    1.0              Vesterbro Ny Skole
+Copenhagen+Frederiksberg                 Søndermarkskolen   7.6  2250.8      2250.8      2197.8       2.8           2.8           2.8    1.0                Søndermarkskolen
+Copenhagen+Frederiksberg                   Bellahøj Skole   7.5  2578.7      2578.7      3311.8       3.1           3.1           4.0    1.0                  Bellahøj Skole
+Copenhagen+Frederiksberg                   Rødkilde Skole   7.5  2150.2      2150.2      2734.6       3.0           3.0           3.7    1.0                  Rødkilde Skole
+Copenhagen+Frederiksberg                 Strandvejsskolen   7.5  2290.2      2290.2       612.4       2.9           2.9           0.7    1.0                Strandvejsskolen
+Copenhagen+Frederiksberg              Amager Fælled Skole   7.5  1370.1      1370.1      2580.6       1.7           1.7           3.2    1.0             Amager Fælled Skole
+Copenhagen+Frederiksberg              Nørrebro Park Skole   7.4  1842.7      1842.7      2062.3       2.4           2.4           2.8    1.0             Nørrebro Park Skole
+Copenhagen+Frederiksberg               Nørre Fælled Skole   7.4   990.0       990.0       824.7       1.3           1.3           1.0    1.0              Nørre Fælled Skole
+Copenhagen+Frederiksberg                   Bavnehøj Skole   7.4  5008.0      5008.0      4437.1       5.7           5.7           5.1    1.0                  Bavnehøj Skole
+Copenhagen+Frederiksberg                      Valby Skole   7.4  2938.1      2938.1      2833.4       3.5           3.5           3.5    1.0                     Valby Skole
+Copenhagen+Frederiksberg                   Korsager Skole   7.3  3204.6      3204.6      5181.1       3.9           3.9           6.8    1.0                  Korsager Skole
+Copenhagen+Frederiksberg                  Utterslev Skole   7.3  1540.0      1540.0      2273.1       1.8           1.8           2.7    1.0                 Utterslev Skole
+Copenhagen+Frederiksberg                    Blågård Skole   7.0  2025.3      2025.3      2497.8       3.2           3.2           3.6    0.9                  Blågårds Skole
+Copenhagen+Frederiksberg                 Kildevældsskolen   7.0  2245.5      2245.5       810.0       3.0           3.0           1.1    1.0                Kildevældsskolen
+Copenhagen+Frederiksberg              Rådmandsgades Skole   6.8  1601.0      1601.0      1586.9       1.9           1.9           1.9    1.0              Rådmandsgade Skole
+Copenhagen+Frederiksberg                   Lundehusskolen   6.8   742.8       742.8       253.6       0.9           0.9           0.3    1.0                  Lundehusskolen
+Copenhagen+Frederiksberg            Grøndalsvængets Skole   6.6  1586.2      1586.2      2182.7       2.0           2.0           2.7    1.0           Grøndalsvængets Skole
+Copenhagen+Frederiksberg                  Ellebjerg Skole   6.6  4158.8      4158.8      4505.8       4.6           4.6           5.2    1.0                 Ellebjerg Skole
+Copenhagen+Frederiksberg                  Tingbjerg Skole   6.4  4447.6      4447.6      5037.3       5.4           5.4           6.4    1.0                 Tingbjerg Skole

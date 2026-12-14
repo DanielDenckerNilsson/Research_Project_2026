@@ -1,0 +1,13 @@
+﻿mode,city,band,n_areas,price_min,price_max,median_min,area_min,area_max
+walk,Copenhagen+Frederiksberg,Lowest,4,54040.0,64075.75,28.59,17.73,56.31
+walk,Copenhagen+Frederiksberg,Middle,4,66611.25,72178.88,18.79,13.8,37.98
+walk,Copenhagen+Frederiksberg,Highest,3,74710.75,79838.5,32.6,29.51,34.54
+walk,Aarhus,Lowest,3,21800.12,24387.12,109.9,71.56,123.78
+walk,Aarhus,Middle,3,27000.43,29570.75,59.7,53.63,97.66
+walk,Aarhus,Highest,3,31087.75,44537.25,38.08,37.74,73.62
+drive,Copenhagen+Frederiksberg,Lowest,4,54040.0,64075.75,2.87,1.79,5.25
+drive,Copenhagen+Frederiksberg,Middle,4,66611.25,72178.88,2.31,1.46,4.41
+drive,Copenhagen+Frederiksberg,Highest,3,74710.75,79838.5,3.77,3.18,4.49
+drive,Aarhus,Lowest,3,21800.12,24387.12,9.43,5.6,10.33
+drive,Aarhus,Middle,3,27000.43,29570.75,5.46,5.44,7.76
+drive,Aarhus,Highest,3,31087.75,44537.25,3.52,3.07,6.68

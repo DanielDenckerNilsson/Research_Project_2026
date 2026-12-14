@@ -1,0 +1,117 @@
+==========================================================================
+ACCESSIBILITY POC v3 - drive travel time to nearest hospital vs. proxies
+==========================================================================
+Claims are about AREAS (postal-code areas, school catchments), not people.
+
+
+==========================================================================
+SUMMARY
+==========================================================================
+Run: 2026-12-03 14:45.  Flat/house: 'Owner-occupied flat', price = mean of latest 8 quarters (2024Q3..2026Q2).
+Mode: drive; measure: travel time in minutes (free-flow driving speeds from OSM maxspeed/road class, no traffic); postal codes = median of 30 random OSM addresses.
+
+Data coverage:
+  Cph+Frb: 11 postal-code areas, 53/56 schools matched; sites per set: acute 8, outpatient 8, psychiatric 8
+  Aarhus: 9 postal-code areas, 27/42 schools matched; sites per set: acute 1, outpatient 1, psychiatric 1
+
+Warnings:
+  ! Aarhus: Acute/emergency hospitals has only 1 site(s) in OSM - this measure is unreliable there.
+  ! Aarhus: Hospitals incl. public outpatient (excl. psychiatry) has only 1 site(s) in OSM - this measure is unreliable there.
+  ! Aarhus: Public psychiatric centres has only 1 site(s) in OSM - this measure is unreliable there.
+  ! Aarhus: only 3 matched schools in the good-school set 'value' - its good-school results depend on a few locations and are fragile.
+  ! Cph+Frb: 'incl. public outpatient' gives exactly the same distances as acute hospitals for postal codes (no separate sites found) - do not count it as an extra result.
+  ! Aarhus: 'incl. public outpatient' gives exactly the same distances as acute hospitals for postal codes (no separate sites found) - do not count it as an extra result.
+  ! Cph+Frb: 'incl. public outpatient' gives exactly the same distances as acute hospitals for schools (no separate sites found) - do not count it as an extra result.
+  ! Aarhus: 'incl. public outpatient' gives exactly the same distances as acute hospitals for schools (no separate sites found) - do not count it as an extra result.
+
+CORRELATIONS  (Spearman rho [95% bootstrap CI]; rho < 0 = poorer areas farther
+from care = the hypothesis; rho > 0 = richer/better-educated areas farther)
+  Flags:  ! unreliable (see warnings)   * CI excludes 0   = same as acute
+
+                                              Cph+Frb                  Aarhus                   Both                     
+  Postal codes -> acute hospitals             +0.42 [-0.21,+0.94]      -0.62 [-0.98,+0.11] !    -0.05 [-0.51,+0.46] !    
+  Postal codes -> incl. public outpatient     +0.42 [-0.21,+0.94] =    -0.62 [-0.98,+0.11] !=   -0.05 [-0.51,+0.46] !=   
+  Postal codes -> psychiatric centres         -0.22 [-0.72,+0.43]      -0.68 [-0.98,+0.11] !    -0.24 [-0.64,+0.26] !    
+  Schools -> acute hospitals                  -0.15 [-0.41,+0.14]      +0.30 [-0.10,+0.65] !    +0.01 [-0.22,+0.24] !    
+  Schools -> incl. public outpatient          -0.15 [-0.41,+0.14] =    +0.30 [-0.10,+0.65] !=   +0.01 [-0.22,+0.24] !=   
+  Schools -> psychiatric centres              -0.04 [-0.31,+0.24]      -0.04 [-0.46,+0.39] !    -0.06 [-0.28,+0.18] !    
+
+Reading:
+  No reliable result has a CI that excludes 0: no clear pattern between area wealth/education and distance to care in this pilot.
+  Multiple tests: 18 correlations were computed; about 0.9 would exclude 0 by chance at the 5% level, and 0 did. Treat isolated hits with caution.
+
+==========================================================================
+EXTRA ANALYSES (exploratory: they come on top of the correlations above,
+so any single hit among them deserves the same caution)
+==========================================================================
+
+1) ACCESS TO GOOD SCHOOLS (driving, min; Spearman rho vs price/m2, [95% CI], * = CI excludes 0)
+   Origins = the sampled addresses; targets = matched schools only (urban schools
+   missing in OSM are not counted). rho < 0 = wealthier areas are closer.
+   good (grades) = top quarter of average grades (kar3) within the city;
+   good (value)  = significantly better than expected given pupils' background.
+   'extra' = time to the nearest good school minus time to the nearest school of
+   any kind, which removes the effect of simply having more schools nearby.
+
+   Cph+Frb: schools used - any 53, good (grades) 15, good (value) 5
+   Aarhus: schools used - any 27, good (grades) 7, good (value) 3   ! fragile: fewer than 5 in value
+
+                                                          Cph+Frb                   Aarhus                    
+  Price vs nearest school (any)                           +0.02 [-0.67,+0.70]       -0.50 [-0.84,+0.25]       
+  Price vs nearest good school (grades)                   -0.26 [-0.85,+0.48]       -0.37 [-0.93,+0.60]       
+  Price vs nearest good school (value)                    -0.31 [-0.76,+0.39]       -0.50 [-0.98,+0.35]       
+  Price vs extra time to good school (grades)             -0.36 [-0.72,+0.33]       -0.34 [-0.87,+0.64]       
+  Price vs extra time to good school (value)              -0.35 [-0.91,+0.35]       -0.35 [-0.87,+0.58]       
+
+2) CENTRE VERSUS PERIPHERY (driving access to the nearest acute hospital)
+   Distance to centre = straight-line km from each sampled address to Cph+Frb: Rådhuspladsen, Aarhus: Store Torv; median per area.
+   If the partial rho is much closer to 0 than the raw rho, the wealth-access link
+   is mostly explained by how far an area lies from the centre.
+
+                                                          Cph+Frb                   Aarhus                    
+  Price vs distance to centre                             -0.61 [-0.99,+0.09]       -0.78 [-1.00,-0.25]*      
+  Access time vs distance to centre                       -0.16 [-0.78,+0.49]       +0.57 [-0.24,+0.93]       
+  Price vs access time (raw)                              +0.42 [-0.21,+0.94]       -0.62 [-0.98,+0.11]       
+  Price vs access time, controlling for centre distance   +0.41 [-0.55,+0.94]       -0.34 [-0.98,+0.54]       
+
+   Median distance to centre (km): Cph+Frb 3.5, Aarhus 4.7
+   Few areas per city (see n in the postal-code table): wide intervals are expected.
+
+==========================================================================
+POSTAL-CODE AREAS
+==========================================================================
+Driving travel time, minutes to nearest hospital (acute: median and p25-p75;
+outpt = incl. public outpatient; psych = psychiatric). Sorted by price.
+
+   city                      area  DKK/m2  acute min  p25-p75  outpt min  psych min
+ Aarhus              8000 Århus C   44537        6.7  6.4-7.1        6.7        7.4
+ Aarhus              8200 Århus N   39533        3.5  2.9-4.3        3.5        4.1
+ Aarhus              8210 Århus V   31088        3.1  2.8-3.9        3.1        6.2
+ Aarhus              8240 Risskov   29571        5.4  4.5-6.3        5.4        3.9
+ Aarhus               8230 Åbyhøj   27382        5.5  5.1-5.9        5.5        7.8
+ Aarhus                  8250 Egå   27000        7.8  7.4-8.1        7.8        5.6
+ Aarhus             8270 Højbjerg   24387       10.3 9.6-11.2       10.3       11.8
+ Aarhus             8220 Brabrand   22868        5.6  4.5-6.2        5.6        8.8
+ Aarhus               8260 Viby J   21800        9.4 8.5-10.0        9.4       12.3
+Cph+Frb             2150 Nordhavn   79838        4.5  4.2-5.3        4.5        1.6
+Cph+Frb 1800-1999 Frederiksberg C   78826        3.2  2.8-3.6        3.2        3.0
+Cph+Frb          1000-1499 Kbh.K.   74711        3.8  3.3-4.3        3.8        4.7
+Cph+Frb          1500-1799 Kbh.V.   72179        4.4  4.2-4.6        4.4        4.0
+Cph+Frb          2100 København Ø   71880        2.5  1.8-2.8        2.5        1.0
+Cph+Frb          2200 København N   68214        2.1  1.9-2.4        2.1        2.5
+Cph+Frb        2000 Frederiksberg   66611        1.5  0.8-2.1        1.5        1.4
+Cph+Frb         2450 København SV   64076        5.2  4.8-6.4        5.2        5.3
+Cph+Frb          2300 København S   57783        2.1  1.3-3.6        2.1        3.2
+Cph+Frb         2400 København NV   56659        1.8  1.5-2.1        1.8        2.6
+Cph+Frb                2500 Valby   54040        3.7  3.1-3.9        3.7        4.6
+
+Schools: see results_schools.csv (80 rows) and diagnostics_v3.txt.
+Every sampled address: addresses_used_drive.csv (postcode, street, coordinates, distances, times).
+
+CAVEATS
+- Realised-sales prices cover owners only (renters missing); BM011 gives no transaction counts.
+- Few postal-code areas (small n); some BM011 areas are grouped.
+- School location = OSM point; pupils may live elsewhere or attend other schools.
+- Driving is one mode; not the same as access (other modes, ambulance).
+- Travel times are modelled (fixed speeds, no traffic, waiting, parking or one-way rules); they are not measured journey times.
+- Area-level claims only (ecological fallacy); correlations are not causal.
